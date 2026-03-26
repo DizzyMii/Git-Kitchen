@@ -1,10 +1,10 @@
-# 📋 Git Kitchen Cheat Sheet
+# Git Kitchen Cheat Sheet
 
 > *Stick this to your workstation. These are the commands you'll need to survive service.*
 
 ---
 
-## 🍴 Essential Git Commands
+## Essential Git Commands
 
 ### `git clone`
 Download a remote repository to your local machine.
@@ -58,7 +58,7 @@ Save your staged changes to the local repository history.
 ```bash
 git commit -m "feat: add my new dish recipe"
 ```
-> 💡 **Tip:** Write commit messages in the imperative mood: *"add recipe"* not *"added recipe"*.
+> **Tip:** Write commit messages in the imperative mood: *"add recipe"* not *"added recipe"*.
 
 ---
 
@@ -80,7 +80,7 @@ Download the latest changes from the remote without applying them to your workin
 # Fetch from the default remote (origin)
 git fetch origin
 ```
-> 💡 **Tip:** Always `fetch` before you start working to see if anything has changed.
+> **Tip:** Always `fetch` before you start working to see if anything has changed.
 
 ---
 
@@ -93,11 +93,11 @@ git pull origin main
 # Pull and rebase instead of merge (cleaner history)
 git pull --rebase origin main
 ```
-> 💡 **Tip:** Prefer `git fetch` + `git rebase` over `git pull` to keep commit history tidy.
+> **Tip:** Prefer `git fetch` + `git rebase` over `git pull` to keep commit history tidy.
 
 ---
 
-## 🔧 Handy Extras
+## Handy Extras
 
 | Command | What it does |
 |---------|-------------|
@@ -110,7 +110,7 @@ git pull --rebase origin main
 
 ---
 
-## 🚨 Merge Conflict Quick Fix
+## Merge Conflict Quick Fix
 
 1. Open the conflicted file and look for `<<<<<<<`, `=======`, `>>>>>>>` markers.
 2. Edit the file to keep the correct content (remove the markers).
