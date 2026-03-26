@@ -88,7 +88,7 @@ git fetch upstream
 ---
 
 ### `git pull`
-Fetch **and** merge the latest changes into your current branch in one step.
+Fetch **and integrate** (merge by default) the latest changes into your current branch in one step.
 ```bash
 # Pull from origin
 git pull origin main
