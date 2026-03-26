@@ -94,18 +94,19 @@ git-hygiene/
    ```markdown
    # Recipe Name
 
-   **Prep Time:** X minutes
-   **Cook Time:** X minutes
-   **Serves:** X
+   **Prep Time:** 15 minutes
+   **Cook Time:** 30 minutes
+   **Serves:** 2–4
 
    ## Ingredients
-   - Item 1
-   - Item 2
+   - 200g ingredient one
+   - 1 cup ingredient two
 
    ## Instructions
    1. Step one
    2. Step two
    ```
+   > 💡 **Tip:** Always include units for times (e.g. `15 minutes`) and a number or range for servings (e.g. `2–4`).
 3. Stage and commit your file:
    ```bash
    git add recipes/your-recipe-name.md
