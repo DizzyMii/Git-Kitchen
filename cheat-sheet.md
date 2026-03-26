@@ -79,9 +79,6 @@ Download the latest changes from the remote without applying them to your workin
 ```bash
 # Fetch from the default remote (origin)
 git fetch origin
-
-# Fetch from the upstream remote (original repo you forked from)
-git fetch upstream
 ```
 > 💡 **Tip:** Always `fetch` before you start working to see if anything has changed.
 
