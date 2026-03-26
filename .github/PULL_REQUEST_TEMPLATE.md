@@ -1,10 +1,10 @@
-## 🏥 Health Inspector Checklist
+## Health Inspector Checklist
 
 *Before your PR can be served to the dining room, the Head Chef must verify it passes inspection. Fill out every item below.*
 
 ---
 
-### 📋 The Checklist
+### The Checklist
 
 - [ ] **One recipe per PR** — this PR adds exactly one recipe file to `recipes/`
 - [ ] **Menu updated** — I have updated exactly one empty slot in `menu.md` with my recipe name and username
@@ -17,7 +17,7 @@
 
 ---
 
-### 🍽️ Recipe Summary
+### Recipe Summary
 
 **Recipe name:** <!-- e.g. Classic Carbonara -->
 **Slot claimed in menu.md:** <!-- e.g. Slot 3 -->
@@ -25,6 +25,6 @@
 
 ---
 
-### 💬 Notes for the Reviewer
+### Notes for the Reviewer
 
 <!-- Any context the reviewer should know about your recipe or changes -->

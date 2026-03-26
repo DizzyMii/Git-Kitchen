@@ -1,10 +1,10 @@
-# 🍳 Git Kitchen: The Overcooked Codebase
+# Git Kitchen: The Overcooked Codebase
 
 > *A multiplayer role-playing game for learning Git collaboration, Pull Request hygiene, and surviving the chaos of a shared codebase.*
 
 ---
 
-## 🧑‍🍳 The Premise
+## The Premise
 
 Welcome to the **Git Kitchen** — the most chaotic restaurant in the open-source world. Every developer on the team is a cook, and everyone is editing the same menu at the same time. Orders are coming in, recipes are half-written, and merge conflicts are piling up faster than dirty dishes.
 
@@ -12,16 +12,16 @@ Your mission? Learn to collaborate like a professional kitchen crew: communicate
 
 ---
 
-## 👥 Roles
+## Roles
 
-### 🎩 Head Chef (Maintainer)
+### Head Chef (Maintainer)
 The Head Chef owns the repository and is responsible for keeping the kitchen running smoothly. Their responsibilities include:
 - Protecting the `main` branch (no direct pushes!)
 - Reviewing and merging Pull Requests
 - Resolving escalated merge conflicts
 - Enforcing the Health Inspector Checklist (see PR template)
 
-### 🧑‍🍳 Line Cooks (Contributors)
+### Line Cooks (Contributors)
 Line Cooks are the contributors. Each cook works on their own branch and submits Pull Requests to add recipes to the menu. Their responsibilities include:
 - Creating a new branch for every recipe
 - Writing clear, descriptive commit messages
@@ -30,7 +30,7 @@ Line Cooks are the contributors. Each cook works on their own branch and submits
 
 ---
 
-## 🗺️ Repository Structure
+## Repository Structure
 
 ```
 git-hygiene/
@@ -45,11 +45,11 @@ git-hygiene/
 
 ---
 
-## 🕹️ Gameplay: 4 Rounds
+## Gameplay: 4 Rounds
 
 ---
 
-### 🥗 Round 1 — Prep Station (Clone & Branch)
+### Round 1 — Prep Station (Clone & Branch)
 
 *Get your workstation ready before service begins.*
 
@@ -70,11 +70,11 @@ git-hygiene/
    git checkout -b recipe/your-recipe-name
    ```
 
-✅ **Round 1 Complete** when every cook has a local branch ready.
+**Round 1 Complete** when every cook has a local branch ready.
 
 ---
 
-### 🍽️ Round 2 — On the Pass (Commit & Pull Requests)
+### Round 2 — On the Pass (Commit & Pull Requests)
 
 *Cook your dish and send it up to the pass for review.*
 
@@ -101,7 +101,7 @@ git-hygiene/
    1. Step one
    2. Step two
    ```
-   > 💡 **Tip:** Always include units for times (e.g. `15 minutes`) and a number or range for servings (e.g. `2–4`).
+   > **Tip:** Always include units for times (e.g. `15 minutes`) and a number or range for servings (e.g. `2–4`).
 3. Stage and commit your file:
    ```bash
    git add recipes/your-recipe-name.md
@@ -115,11 +115,11 @@ git-hygiene/
 6. Fill out the **Health Inspector Checklist** in the PR description completely.
 7. Request a review from another Line Cook.
 
-✅ **Round 2 Complete** when every cook has an open PR with the checklist filled out.
+**Round 2 Complete** when every cook has an open PR with the checklist filled out.
 
 ---
 
-### 🔄 Round 3 — Mise en Place (Fetch & Pull)
+### Round 3 — Mise en Place (Fetch & Pull)
 
 *Keep your workstation in sync while other cooks are working.*
 
@@ -148,13 +148,13 @@ git-hygiene/
    git push origin recipe/your-recipe-name --force-with-lease
    ```
 
-> 💡 **Tip:** `git fetch` downloads changes without applying them. `git pull` fetches *and* merges in one step. Prefer `fetch` + `rebase` to keep a clean history.
+> **Tip:** `git fetch` downloads changes without applying them. `git pull` fetches *and* merges in one step. Prefer `fetch` + `rebase` to keep a clean history.
 
-✅ **Round 3 Complete** when every cook's branch is up to date with the latest `main`.
+**Round 3 Complete** when every cook's branch is up to date with the latest `main`.
 
 ---
 
-### 🔥 Round 4 — Fire! (Merge Conflicts)
+### Round 4 — Fire! (Merge Conflicts)
 
 *Two cooks edited the same line. Now it's chaos. Resolve it.*
 
@@ -183,13 +183,13 @@ git-hygiene/
    ```
 6. Push the resolved branch and update your PR.
 
-> 💡 **Tip:** Communication is the best merge conflict prevention. Use PR comments to coordinate who is editing which lines.
+> **Tip:** Communication is the best merge conflict prevention. Use PR comments to coordinate who is editing which lines.
 
-✅ **Round 4 Complete** when all PRs are merged and `menu.md` lists every cook's recipe without conflicts.
+**Round 4 Complete** when all PRs are merged and `menu.md` lists every cook's recipe without conflicts.
 
 ---
 
-## 🏆 Winning Condition
+## Winning Condition
 
 The kitchen wins together when:
 - [ ] Every Line Cook has a merged PR
@@ -200,7 +200,7 @@ The kitchen wins together when:
 
 ---
 
-## 📖 Resources
+## Resources
 
 - [`cheat-sheet.md`](./cheat-sheet.md) — Quick Git command reference
 - [`menu.md`](./menu.md) — The shared menu
