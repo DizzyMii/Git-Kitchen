@@ -49,28 +49,23 @@ git-hygiene/
 
 ---
 
-### 🥗 Round 1 — Prep Station (Fork & Clone)
+### 🥗 Round 1 — Prep Station (Clone & Branch)
 
 *Get your workstation ready before service begins.*
 
 **Goal:** Set up your local development environment.
 
 **Steps:**
-1. **Fork** this repository to your own GitHub account.
-2. **Clone** your fork to your local machine:
+1. **Clone** this repository to your local machine:
    ```bash
-   git clone https://github.com/<your-username>/git-hygiene.git
+   git clone https://github.com/<head-chef-username>/git-hygiene.git
    cd git-hygiene
    ```
-3. Add the original repository as an upstream remote so you can fetch updates:
-   ```bash
-   git remote add upstream https://github.com/<head-chef-username>/git-hygiene.git
-   ```
-4. Confirm your remotes are set up correctly:
+2. Confirm your remote is set up correctly:
    ```bash
    git remote -v
    ```
-5. Create a new branch named after your recipe (use lowercase and hyphens):
+3. Create a new branch named after your recipe (use lowercase and hyphens):
    ```bash
    git checkout -b recipe/your-recipe-name
    ```
@@ -112,11 +107,11 @@ git-hygiene/
    git add recipes/your-recipe-name.md
    git commit -m "feat: add classic carbonara recipe"
    ```
-4. Push your branch to your fork:
+4. Push your branch to the repository:
    ```bash
    git push origin recipe/your-recipe-name
    ```
-5. Open a Pull Request from your fork's branch to the Head Chef's `main` branch.
+5. Open a Pull Request from your branch to the `main` branch.
 6. Fill out the **Health Inspector Checklist** in the PR description completely.
 7. Request a review from another Line Cook.
 
@@ -131,24 +126,24 @@ git-hygiene/
 **Goal:** Practice fetching and pulling upstream changes without overwriting your work.
 
 **Steps:**
-1. While your PR is under review, fetch the latest changes from upstream:
+1. While your PR is under review, fetch the latest changes from origin:
    ```bash
-   git fetch upstream
+   git fetch origin
    ```
 2. Switch to your local `main` branch:
    ```bash
    git checkout main
    ```
-3. Merge the upstream changes into your local `main`:
+3. Merge the latest changes into your local `main`:
    ```bash
-   git merge upstream/main
+   git merge origin/main
    ```
 4. Switch back to your recipe branch and rebase it on the updated `main`:
    ```bash
    git checkout recipe/your-recipe-name
    git rebase main
    ```
-5. Force-push the rebased branch to your fork (since history was rewritten):
+5. Force-push the rebased branch (since history was rewritten):
    ```bash
    git push origin recipe/your-recipe-name --force-with-lease
    ```
@@ -169,8 +164,8 @@ git-hygiene/
 1. The Head Chef will merge one PR into `main` first.
 2. All other cooks must now fetch and pull the updated `main`:
    ```bash
-   git fetch upstream
-   git rebase upstream/main
+   git fetch origin
+   git rebase origin/main
    ```
 3. If Git reports a **merge conflict** in `menu.md`, open the file and look for conflict markers:
    ```
@@ -178,7 +173,7 @@ git-hygiene/
    Your version of the line
    =======
    The other cook's version
-   >>>>>>> upstream/main
+   >>>>>>> origin/main
    ```
 4. Edit the file to resolve the conflict — keep both contributions if possible!
 5. Stage the resolved file and continue the rebase:
