@@ -6,7 +6,7 @@ Here is an example to show your Line Cooks exactly what the process should look 
 
 ---
 
-## 💻 1. Example Commits (Conventional Commits)
+## 1. Example Commits (Conventional Commits)
 
 Conventional commits follow a specific format: `<type>(<optional scope>): <description>`. 
 
@@ -34,7 +34,7 @@ Where: `recipes/classic-carbonara.md`
 
 ---
 
-## 📝 2. Example Pull Request Description
+## 2. Example Pull Request Description
 
 *When you open your PR on GitHub, copy the template and fill it out like the example below:*
 
@@ -75,7 +75,7 @@ Nothing special here! Opted for guanciale instead of pancetta for authenticity. 
 
 ---
 
-## 🗣️ 3. How to Leave a Great Code Review Comment
+## 3. How to Leave a Great Code Review Comment
 
 When you review another cook's Pull Request, we expect you to be clear, polite, and actionable. We use **Conventional Comments** to help the author understand the intent of your feedback.
 

@@ -1,4 +1,4 @@
-## 📝 The 3 Ws of Code Review
+## The 3 Ws of Code Review
 
 **What:** 
 <!-- Briefly describe what this Pull Request does. E.g., Added the Classic Carbonara recipe to the repository. -->
@@ -11,7 +11,7 @@
 
 ---
 
-## 📋 Health Inspector Checklist
+## Health Inspector Checklist
 
 *Before your PR can be served to the dining room, the Head Chef must verify it passes inspection. Fill out every item below.*
 
@@ -26,7 +26,7 @@
 
 ---
 
-### 👨‍🍳 Recipe & Cook Details
+### Recipe & Cook Details
 
 **Recipe name:** <!-- e.g. Classic Carbonara -->
 **Slot claimed in menu.md:** <!-- e.g. Slot 3 -->
