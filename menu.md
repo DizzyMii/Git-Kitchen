@@ -17,7 +17,7 @@
 | 7 | *(empty slot — waiting for a cook!)* | — | Open |
 | 8 | *(empty slot — waiting for a cook!)* | — | Open |
 | 9 | *(empty slot — waiting for a cook!)* | — | Open |
-| 10 | *(empty slot — waiting for a cook!)* | — | Open |
+| 10 | Salad | @BadCook | Added |
 
 ---
 
