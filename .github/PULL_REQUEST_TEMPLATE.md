@@ -15,6 +15,14 @@
 - [ ] **Branch is up to date** — I have fetched the latest `main` and rebased my branch before opening this PR
 - [ ] **No direct push to `main`** — this PR was opened from a feature branch, not `main`
 
+### "Gold Standard" Developer Practices
+*Even in the kitchen, we follow industry best practices:*
+- [ ] **Self-review:** I have performed a self-review of my own code before submitting.
+- [ ] **Documentation:** I have made corresponding changes to the documentation (if applicable).
+- [ ] **Linting/Style:** My code follows the agreed-upon style guidelines of this project.
+- [ ] **Testing:** I have added tests that prove my feature works or my fix is effective (or verified it manually).
+- [ ] **Clean Output:** My changes generate no new warnings or build errors.
+
 ---
 
 ### Recipe Summary
