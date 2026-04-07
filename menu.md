@@ -14,7 +14,7 @@
 | 4 | *(empty slot — waiting for a cook!)* | — | Open |
 | 5 | *(empty slot — waiting for a cook!)* | — | Open |
 | 6 | *(empty slot — waiting for a cook!)* | — | Open |
-| 7 | *(empty slot — waiting for a cook!)* | — | Open |
+| 7 | Pancake | @BadCook | Added |
 | 8 | *(empty slot — waiting for a cook!)* | — | Open |
 | 9 | *(empty slot — waiting for a cook!)* | — | Open |
 | 10 | *(empty slot — waiting for a cook!)* | — | Open |
