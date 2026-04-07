@@ -11,7 +11,7 @@
 | 1 | *(empty slot — waiting for a cook!)* | — | Open |
 | 2 | *(empty slot — waiting for a cook!)* | — | Open |
 | 3 | *(empty slot — waiting for a cook!)* | — | Open |
-| 4 | *(empty slot — waiting for a cook!)* | — | Open |
+| 4 | Taco | @BadCook | Added |
 | 5 | *(empty slot — waiting for a cook!)* | — | Open |
 | 6 | *(empty slot — waiting for a cook!)* | — | Open |
 | 7 | *(empty slot — waiting for a cook!)* | — | Open |
