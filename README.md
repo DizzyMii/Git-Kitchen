@@ -12,6 +12,25 @@ Your mission? Learn to collaborate like a professional kitchen crew: communicate
 
 ---
 
+## Things You'll Learn
+
+By playing through Git Kitchen, you'll build real, hands-on experience with the Git collaboration workflow used in professional software teams:
+
+| Skill | Where You Practice It |
+|-------|-----------------------|
+| **Cloning a repository** | Round 1 — Prep Station |
+| **Creating & switching branches** | Round 1 — Prep Station |
+| **Writing descriptive commit messages** | Round 2 — On the Pass |
+| **Staging & committing changes** | Round 2 — On the Pass |
+| **Pushing branches to a remote** | Round 2 — On the Pass |
+| **Opening & reviewing Pull Requests** | Round 2 — On the Pass |
+| **Fetching & pulling upstream changes** | Round 3 — Mise en Place |
+| **Rebasing to keep a clean history** | Round 3 — Mise en Place |
+| **Resolving merge conflicts** | Round 4 — Fire! |
+| **Collaborating with a shared codebase** | All rounds |
+
+---
+
 ## Roles
 
 ### Head Chef (Maintainer)
