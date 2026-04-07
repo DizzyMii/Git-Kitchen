@@ -36,6 +36,20 @@ We are learning Git because it is the industry standard for teamwork. It gives u
 - **Traceability (The Receipt):** If a perfectly good test suddenly breaks tomorrow, Git lets us look at the receipt and see *exactly* who changed the recipe and when.
 - **Collaboration:** It lets us build a massive automation framework together without stepping on each other's toes.
 
+## 🛒 Kitchen Prerequisites (What You Need Before We Start)
+
+Before we start cooking, you'll need to make sure you have your basic kitchen utensils installed on your computer. 
+
+1. **Git:** The management system itself. (Download at [git-scm.com](https://git-scm.com/downloads))
+2. **A Code Editor:** Your cutting board. We recommend **VS Code** (Download at [code.visualstudio.com](https://code.visualstudio.com/))
+3. **A GitHub Account:** Your chef profile where our master menu lives.
+
+**Checking Your Setup:**
+Not sure if you have everything? We've written a quick script that acts as a health inspector. 
+Open your terminal (PowerShell for Windows, Terminal for Mac) and run:
+- On Windows: `.\verify-kitchen-setup.ps1`
+- On Mac/Linux: `./verify-kitchen-setup.sh`
+
 ---
 
 ## Service Schedule (Timeline)
