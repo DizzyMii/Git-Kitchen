@@ -10,18 +10,27 @@ Here is an example to show your Line Cooks exactly what the process should look 
 
 Conventional commits follow a specific format: `<type>(<optional scope>): <description>`. 
 
-For the Git Kitchen, your commits might look like this:
+For the Git Kitchen, a high-quality "traditional" commit should include the subject line, a blank line, and a body explaining *what, why,* and *where*:
 
 **Adding a recipe:**
-`feat: add classic carbonara recipe`
-`feat(pasta): introduce classic carbonara to the menu`
+```text
+feat: add classic carbonara recipe
 
-**Fixing a typo in your recipe:**
-`fix: correct cook time for carbonara`
+What: Added the classic carbonara file to the `recipes` directory, 
+and claimed an empty slot on the menu.
+Why: This was done so that we have a delicious pasta option 
+on the menu for our guests.
+Where: `recipes/classic-carbonara.md`, `menu.md`
+```
 
-**Formatting or styling (fixing markdown):**
-`style: fix markdown formatting in carbonara ingredients list`
-`docs: update carbonara recipe instructions`
+**Fixing a typo:**
+```text
+fix: correct cook time for carbonara
+
+What: Changed the cook time from 300 minutes to 30 minutes.
+Why: 300 minutes would start a fire in the kitchen.
+Where: `recipes/classic-carbonara.md`
+```
 
 ---
 
@@ -63,3 +72,17 @@ For the Git Kitchen, your commits might look like this:
 ### Notes for the Reviewer
 
 Nothing special here! Opted for guanciale instead of pancetta for authenticity. Let me know if the formatting looks good!
+
+---
+
+## 🗣️ 3. How to Leave a Great Code Review Comment
+
+When you review another cook's Pull Request, we expect you to be clear, polite, and actionable. We use **Conventional Comments** to help the author understand the intent of your feedback.
+
+Start your review comments with one of these labels:
+
+- `suggestion:` — A proposed change to the code or text. *("suggestion: Maybe say 'whisk' instead of 'stir' here.")*
+- `issue:` — A blocker or major problem that violates the Health Inspector checklist. *("issue: You claimed slot 3, but that's already taken!")*
+- `question:` — A genuine question about the implementation. *("question: Are you sure 300 minutes is right for chicken?")*
+- `nitpick:` — A tiny formatting or stylistic complaint that isn't a huge deal but should be fixed. *("nitpick: There's an extra space here.")*
+- `praise:` — Highlighting something you loved! *("praise: This recipe sounds absolutely delicious!")*
