@@ -9,7 +9,7 @@
 | # | Recipe | Chef | Status |
 |---|--------|------|--------|
 | 1 | *(empty slot — waiting for a cook!)* | — | Open |
-| 2 | *(empty slot — waiting for a cook!)* | — | Open |
+| 2 | Classic Carbonara | @AntigravityBot | Added |
 | 3 | *(empty slot — waiting for a cook!)* | — | Open |
 | 4 | *(empty slot — waiting for a cook!)* | — | Open |
 | 5 | *(empty slot — waiting for a cook!)* | — | Open |
