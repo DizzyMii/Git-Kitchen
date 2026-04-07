@@ -1,19 +1,24 @@
-# Git Kitchen: Player Handouts
+# Git Kitchen: Player Task Tickets
 
-Pass these out to your 10 Line Cooks so they don't have to spend time making up a recipe during the game! The recipes are pre-formatted to match the expected Pull Request template.
+Give each of your Line Cooks one of the "Tickets" below. It provides them with their recipe and outlines their specific tasks, but they still have to run the Git commands and write the PR themselves!
 
-To use: Have each player pick a recipe, create a file (e.g. `recipes/classic-carbonara.md`), and copy their assigned text block into it.
+*Note: The Head Chef has claimed Slot 1, so pick an open slot from 2 through 10.*
 
 ---
 
-## 👨‍🍳 Player 1: Classic Carbonara
-Filename: `recipes/classic-carbonara.md`
+## 👨‍🍳 Ticket 1: Classic Carbonara
+
+**Your Kitchen Tasks:**
+1. **Branch out:** Create a new branch named `recipe/classic-carbonara`.
+2. **Prep the dish:** Create a file named `classic-carbonara.md` inside the `recipes/` folder and paste the recipe below into it. 
+3. **Update the menu:** Claim an open slot in `menu.md` and update it with your recipe name and GitHub username.
+4. **Commit:** Write a *Conventional Commit* message. Make sure the body answers *What, Why, and Where*.
+5. **Serve:** Push your branch and open a Pull Request. Complete the 3 Ws and Health Inspector Checklist.
+
+**Your Recipe Content:**
 ```markdown
 # Classic Carbonara
-
-**Prep Time:** 10 minutes
-**Cook Time:** 15 minutes
-**Serves:** 2–4
+**Prep Time:** 10 minutes | **Cook Time:** 15 minutes | **Serves:** 2–4
 
 ## Ingredients
 - 200g spaghetti
@@ -26,19 +31,24 @@ Filename: `recipes/classic-carbonara.md`
 1. Boil the pasta in salted water until al dente.
 2. Crisp the guanciale in a pan.
 3. Whisk eggs and cheese in a bowl to make a paste.
-4. Toss hot pasta with guanciale, remove from heat, and quickly stir in the egg mixture.
+4. Toss hot pasta with guanciale, remove from heat, quickly stir in egg mixture.
 ```
 
 ---
 
-## 👩‍🍳 Player 2: Lemon Herb Chicken
-Filename: `recipes/lemon-herb-chicken.md`
+## 👩‍🍳 Ticket 2: Lemon Herb Chicken
+
+**Your Kitchen Tasks:**
+1. **Branch out:** Create a new branch named `recipe/lemon-herb-chicken`.
+2. **Prep the dish:** Create a file named `lemon-herb-chicken.md` inside the `recipes/` folder and paste the recipe below into it. 
+3. **Update the menu:** Claim an open slot in `menu.md` and update it with your recipe name and GitHub username.
+4. **Commit:** Write a *Conventional Commit* message. Make sure the body answers *What, Why, and Where*.
+5. **Serve:** Push your branch and open a Pull Request. Complete the 3 Ws and Health Inspector Checklist.
+
+**Your Recipe Content:**
 ```markdown
 # Lemon Herb Chicken
-
-**Prep Time:** 15 minutes
-**Cook Time:** 25 minutes
-**Serves:** 4
+**Prep Time:** 15 minutes | **Cook Time:** 25 minutes | **Serves:** 4
 
 ## Ingredients
 - 4 boneless, skinless chicken breasts
@@ -51,47 +61,57 @@ Filename: `recipes/lemon-herb-chicken.md`
 1. Preheat the oven to 400°F (200°C).
 2. Mix olive oil, garlic, lemon juice, and herbs in a bowl.
 3. Toss the chicken in the marinade.
-4. Roast the chicken in the oven until cooked through (internal temp 165°F).
+4. Roast the chicken in the oven until cooked through.
 ```
 
 ---
 
-## 👨‍🍳 Player 3: Mushroom Risotto
-Filename: `recipes/mushroom-risotto.md`
+## 👨‍🍳 Ticket 3: Mushroom Risotto
+
+**Your Kitchen Tasks:**
+1. **Branch out:** Create a new branch named `recipe/mushroom-risotto`.
+2. **Prep the dish:** Create a file named `mushroom-risotto.md` inside the `recipes/` folder and paste the recipe below into it. 
+3. **Update the menu:** Claim an open slot in `menu.md` and update it with your recipe name and GitHub username.
+4. **Commit:** Write a *Conventional Commit* message. Make sure the body answers *What, Why, and Where*.
+5. **Serve:** Push your branch and open a Pull Request. Complete the 3 Ws and Health Inspector Checklist.
+
+**Your Recipe Content:**
 ```markdown
 # Mushroom Risotto
-
-**Prep Time:** 10 minutes
-**Cook Time:** 30 minutes
-**Serves:** 4
+**Prep Time:** 10 minutes | **Cook Time:** 30 minutes | **Serves:** 4
 
 ## Ingredients
 - 1 cup arborio rice
-- 4 cups chicken or vegetable broth (warm)
-- 1 cup sliced cremini mushrooms
+- 4 cups warm broth
+- 1 cup sliced mushrooms
 - 1/2 cup parmesan cheese
 - 1/4 cup dry white wine
 
 ## Instructions
 1. Sauté the mushrooms until golden brown; set aside.
 2. Toast the arborio rice in the pan with a bit of butter.
-3. Deglaze with white wine, then slowly add warm broth one ladle at a time, stirring until absorbed.
+3. Deglaze with white wine, then slowly add warm broth one ladle at a time.
 4. Stir in cooked mushrooms and parmesan right before serving.
 ```
 
 ---
 
-## 👩‍🍳 Player 4: Spicy Tofu Stir-Fry
-Filename: `recipes/spicy-tofu-stirfry.md`
+## 👩‍🍳 Ticket 4: Spicy Tofu Stir-Fry
+
+**Your Kitchen Tasks:**
+1. **Branch out:** Create a new branch named `recipe/spicy-tofu-stirfry`.
+2. **Prep the dish:** Create a file named `spicy-tofu-stirfry.md` inside the `recipes/` folder and paste the recipe below into it. 
+3. **Update the menu:** Claim an open slot in `menu.md` and update it with your recipe name and GitHub username.
+4. **Commit:** Write a *Conventional Commit* message. Make sure the body answers *What, Why, and Where*.
+5. **Serve:** Push your branch and open a Pull Request. Complete the 3 Ws and Health Inspector Checklist.
+
+**Your Recipe Content:**
 ```markdown
 # Spicy Tofu Stir-Fry
-
-**Prep Time:** 15 minutes
-**Cook Time:** 15 minutes
-**Serves:** 2
+**Prep Time:** 15 minutes | **Cook Time:** 15 minutes | **Serves:** 2
 
 ## Ingredients
-- 1 block firm tofu (pressed and cubed)
+- 1 block firm tofu
 - 2 cups broccoli florets
 - 3 tbsp soy sauce
 - 1 tbsp chili garlic paste
@@ -106,14 +126,19 @@ Filename: `recipes/spicy-tofu-stirfry.md`
 
 ---
 
-## 👨‍🍳 Player 5: Margherita Pizza
-Filename: `recipes/margherita-pizza.md`
+## 👨‍🍳 Ticket 5: Margherita Pizza
+
+**Your Kitchen Tasks:**
+1. **Branch out:** Create a new branch named `recipe/margherita-pizza`.
+2. **Prep the dish:** Create a file named `margherita-pizza.md` inside the `recipes/` folder and paste the recipe below into it. 
+3. **Update the menu:** Claim an open slot in `menu.md` and update it with your recipe name and GitHub username.
+4. **Commit:** Write a *Conventional Commit* message. Make sure the body answers *What, Why, and Where*.
+5. **Serve:** Push your branch and open a Pull Request. Complete the 3 Ws and Health Inspector Checklist.
+
+**Your Recipe Content:**
 ```markdown
 # Margherita Pizza
-
-**Prep Time:** 20 minutes
-**Cook Time:** 12 minutes
-**Serves:** 2–3
+**Prep Time:** 20 minutes | **Cook Time:** 12 minutes | **Serves:** 2–3
 
 ## Ingredients
 - 1 ball of pizza dough
@@ -127,22 +152,26 @@ Filename: `recipes/margherita-pizza.md`
 2. Spread the crushed tomatoes evenly over the base.
 3. Distribute slices of fresh mozzarella.
 4. Bake at maximum oven heat until crust is charred and cheese is bubbly.
-5. Top with fresh basil and olive oil before serving.
 ```
 
 ---
 
-## 👩‍🍳 Player 6: Beef Stroganoff
-Filename: `recipes/beef-stroganoff.md`
+## 👩‍🍳 Ticket 6: Beef Stroganoff
+
+**Your Kitchen Tasks:**
+1. **Branch out:** Create a new branch named `recipe/beef-stroganoff`.
+2. **Prep the dish:** Create a file named `beef-stroganoff.md` inside the `recipes/` folder and paste the recipe below into it. 
+3. **Update the menu:** Claim an open slot in `menu.md` and update it with your recipe name and GitHub username.
+4. **Commit:** Write a *Conventional Commit* message. Make sure the body answers *What, Why, and Where*.
+5. **Serve:** Push your branch and open a Pull Request. Complete the 3 Ws and Health Inspector Checklist.
+
+**Your Recipe Content:**
 ```markdown
 # Beef Stroganoff
-
-**Prep Time:** 15 minutes
-**Cook Time:** 20 minutes
-**Serves:** 4
+**Prep Time:** 15 minutes | **Cook Time:** 20 minutes | **Serves:** 4
 
 ## Ingredients
-- 1 lb beef sirloin, cut into thin strips
+- 1 lb beef sirloin, cut into strips
 - 8 oz egg noodles
 - 1 cup sour cream
 - 1/2 cup beef broth
@@ -157,14 +186,19 @@ Filename: `recipes/beef-stroganoff.md`
 
 ---
 
-## 👨‍🍳 Player 7: Thai Green Curry
-Filename: `recipes/thai-green-curry.md`
+## 👨‍🍳 Ticket 7: Thai Green Curry
+
+**Your Kitchen Tasks:**
+1. **Branch out:** Create a new branch named `recipe/thai-green-curry`.
+2. **Prep the dish:** Create a file named `thai-green-curry.md` inside the `recipes/` folder and paste the recipe below into it. 
+3. **Update the menu:** Claim an open slot in `menu.md` and update it with your recipe name and GitHub username.
+4. **Commit:** Write a *Conventional Commit* message. Make sure the body answers *What, Why, and Where*.
+5. **Serve:** Push your branch and open a Pull Request. Complete the 3 Ws and Health Inspector Checklist.
+
+**Your Recipe Content:**
 ```markdown
 # Thai Green Curry
-
-**Prep Time:** 15 minutes
-**Cook Time:** 20 minutes
-**Serves:** 4
+**Prep Time:** 15 minutes | **Cook Time:** 20 minutes | **Serves:** 4
 
 ## Ingredients
 - 2 tbsp green curry paste
@@ -182,14 +216,19 @@ Filename: `recipes/thai-green-curry.md`
 
 ---
 
-## 👩‍🍳 Player 8: Chocolate Lava Cake
-Filename: `recipes/chocolate-lava-cake.md`
+## 👩‍🍳 Ticket 8: Chocolate Lava Cake
+
+**Your Kitchen Tasks:**
+1. **Branch out:** Create a new branch named `recipe/chocolate-lava-cake`.
+2. **Prep the dish:** Create a file named `chocolate-lava-cake.md` inside the `recipes/` folder and paste the recipe below into it. 
+3. **Update the menu:** Claim an open slot in `menu.md` and update it with your recipe name and GitHub username.
+4. **Commit:** Write a *Conventional Commit* message. Make sure the body answers *What, Why, and Where*.
+5. **Serve:** Push your branch and open a Pull Request. Complete the 3 Ws and Health Inspector Checklist.
+
+**Your Recipe Content:**
 ```markdown
 # Chocolate Lava Cake
-
-**Prep Time:** 15 minutes
-**Cook Time:** 12 minutes
-**Serves:** 2
+**Prep Time:** 15 minutes | **Cook Time:** 12 minutes | **Serves:** 2
 
 ## Ingredients
 - 1/2 cup dark chocolate chips
@@ -202,19 +241,24 @@ Filename: `recipes/chocolate-lava-cake.md`
 1. Melt the chocolate and butter together until smooth.
 2. Beat the eggs and sugar until light and fluffy.
 3. Fold the melted chocolate mixture and flour into the eggs.
-4. Divide into ramekins and bake at 425°F (220°C) until edges are set but center remains jiggly.
+4. Divide into ramekins and bake at 425°F until edges are set.
 ```
 
 ---
 
-## 👨‍🍳 Player 9: Honey Glazed Salmon
-Filename: `recipes/honey-glazed-salmon.md`
+## 👨‍🍳 Ticket 9: Honey Glazed Salmon
+
+**Your Kitchen Tasks:**
+1. **Branch out:** Create a new branch named `recipe/honey-glazed-salmon`.
+2. **Prep the dish:** Create a file named `honey-glazed-salmon.md` inside the `recipes/` folder and paste the recipe below into it. 
+3. **Update the menu:** Claim an open slot in `menu.md` and update it with your recipe name and GitHub username.
+4. **Commit:** Write a *Conventional Commit* message. Make sure the body answers *What, Why, and Where*.
+5. **Serve:** Push your branch and open a Pull Request. Complete the 3 Ws and Health Inspector Checklist.
+
+**Your Recipe Content:**
 ```markdown
 # Honey Glazed Salmon
-
-**Prep Time:** 10 minutes
-**Cook Time:** 15 minutes
-**Serves:** 2
+**Prep Time:** 10 minutes | **Cook Time:** 15 minutes | **Serves:** 2
 
 ## Ingredients
 - 2 salmon fillets
@@ -232,17 +276,22 @@ Filename: `recipes/honey-glazed-salmon.md`
 
 ---
 
-## 👩‍🍳 Player 10: Garlic Butter Shrimp
-Filename: `recipes/garlic-butter-shrimp.md`
+## 👩‍🍳 Ticket 10: Garlic Butter Shrimp
+
+**Your Kitchen Tasks:**
+1. **Branch out:** Create a new branch named `recipe/garlic-butter-shrimp`.
+2. **Prep the dish:** Create a file named `garlic-butter-shrimp.md` inside the `recipes/` folder and paste the recipe below into it. 
+3. **Update the menu:** Claim an open slot in `menu.md` and update it with your recipe name and GitHub username.
+4. **Commit:** Write a *Conventional Commit* message. Make sure the body answers *What, Why, and Where*.
+5. **Serve:** Push your branch and open a Pull Request. Complete the 3 Ws and Health Inspector Checklist.
+
+**Your Recipe Content:**
 ```markdown
 # Garlic Butter Shrimp
-
-**Prep Time:** 10 minutes
-**Cook Time:** 10 minutes
-**Serves:** 3–4
+**Prep Time:** 10 minutes | **Cook Time:** 10 minutes | **Serves:** 3–4
 
 ## Ingredients
-- 1 lb large shrimp (peeled and deveined)
+- 1 lb large shrimp 
 - 4 tbsp unsalted butter
 - 4 cloves garlic, minced
 - 1 tbsp lemon juice
@@ -250,7 +299,7 @@ Filename: `recipes/garlic-butter-shrimp.md`
 
 ## Instructions
 1. Melt butter in a large skillet over medium heat.
-2. Add the minced garlic and cook until fragrant (do not let it burn).
+2. Add the minced garlic and cook until fragrant.
 3. Toss the shrimp in the garlic butter and cook until pink and opaque.
 4. Squeeze lemon juice over the top and garnish with chopped parsley.
 ```
